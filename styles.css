@@ -1,0 +1,116 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(to bottom right, #fdfbfb, #ebedee);
+  color: #333;
+  line-height: 1.6;
+}
+
+
+nav {
+  background: #2575fc;
+  padding: 12px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 18px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ff7eb3;
+}
+
+
+.container {
+  width: 85%;
+  max-width: 950px;
+  margin: auto;
+  padding: 20px;
+}
+
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 4px solid #000000;
+}
+
+header h1 {
+  font-size: 2.4rem;
+  margin-bottom: 5px;
+  color: #030405;
+}
+
+.tagline {
+  font-style: italic;
+  color: #555;
+}
+
+section {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 35px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+h2 {
+  color: #6a11cb;
+  margin-bottom: 10px;
+}
+
+
+ul {
+  list-style: none;
+}
+
+ul li::before {
+  content: "✨";
+  margin-right: 8px;
+}
+
+
+a {
+  color: #2575fc;
+}
+
+a:hover {
+  color: #6a11cb;
+}
+
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #2575fc;
+  color: white;
+  border-radius: 8px;
+  margin-top: 40px;
+}
